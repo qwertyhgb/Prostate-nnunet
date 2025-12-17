@@ -1,0 +1,2756 @@
+{
+    "Prostate_0001": {
+        "category": "BPH",
+        "original_id": "0000000441",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0002": {
+        "category": "BPH",
+        "original_id": "0000002080",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0003": {
+        "category": "BPH",
+        "original_id": "0000005610",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0004": {
+        "category": "BPH",
+        "original_id": "0000006081",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0005": {
+        "category": "BPH",
+        "original_id": "0000007367",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0006": {
+        "category": "BPH",
+        "original_id": "0000008713",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0007": {
+        "category": "BPH",
+        "original_id": "0000011331",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0008": {
+        "category": "BPH",
+        "original_id": "0000012179",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0009": {
+        "category": "BPH",
+        "original_id": "0000013099",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0010": {
+        "category": "BPH",
+        "original_id": "0000013470",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0011": {
+        "category": "BPH",
+        "original_id": "0000014117",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0012": {
+        "category": "BPH",
+        "original_id": "0000015040",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0013": {
+        "category": "BPH",
+        "original_id": "0000015167",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0014": {
+        "category": "BPH",
+        "original_id": "0000017018",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0015": {
+        "category": "BPH",
+        "original_id": "0000018400",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0016": {
+        "category": "BPH",
+        "original_id": "0000019177",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0017": {
+        "category": "BPH",
+        "original_id": "0000022142",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0018": {
+        "category": "BPH",
+        "original_id": "0000023688",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0019": {
+        "category": "BPH",
+        "original_id": "0000024923",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0020": {
+        "category": "BPH",
+        "original_id": "0000025086",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0021": {
+        "category": "BPH",
+        "original_id": "0000025967",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0022": {
+        "category": "BPH",
+        "original_id": "0000026156",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0023": {
+        "category": "BPH",
+        "original_id": "0000027417",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0024": {
+        "category": "BPH",
+        "original_id": "0000029956",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0025": {
+        "category": "BPH",
+        "original_id": "0000035941",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0026": {
+        "category": "BPH",
+        "original_id": "0000044758",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0027": {
+        "category": "BPH",
+        "original_id": "0000048552",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0028": {
+        "category": "BPH",
+        "original_id": "0000050862",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0029": {
+        "category": "BPH",
+        "original_id": "0000052159",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0030": {
+        "category": "BPH",
+        "original_id": "0000053950",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0031": {
+        "category": "BPH",
+        "original_id": "0000055773",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0032": {
+        "category": "BPH",
+        "original_id": "0000058718",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0033": {
+        "category": "BPH",
+        "original_id": "0000059316",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0034": {
+        "category": "BPH",
+        "original_id": "0000060212",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0035": {
+        "category": "BPH",
+        "original_id": "0000063587",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0036": {
+        "category": "BPH",
+        "original_id": "0000074116",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0037": {
+        "category": "BPH",
+        "original_id": "0000078021",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0038": {
+        "category": "BPH",
+        "original_id": "0000078292",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0039": {
+        "category": "BPH",
+        "original_id": "0000085456",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0040": {
+        "category": "BPH",
+        "original_id": "0000087010",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0041": {
+        "category": "BPH",
+        "original_id": "0000090107",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0042": {
+        "category": "BPH",
+        "original_id": "0000091779",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0043": {
+        "category": "BPH",
+        "original_id": "0000104196",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0044": {
+        "category": "BPH",
+        "original_id": "0000105926",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0045": {
+        "category": "BPH",
+        "original_id": "0000107750",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0046": {
+        "category": "BPH",
+        "original_id": "0000108373",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0047": {
+        "category": "BPH",
+        "original_id": "0000110142",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0048": {
+        "category": "BPH",
+        "original_id": "0000112362",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0049": {
+        "category": "BPH",
+        "original_id": "0000116111",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0050": {
+        "category": "BPH",
+        "original_id": "0000117901",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0051": {
+        "category": "BPH",
+        "original_id": "0000118039",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0052": {
+        "category": "BPH",
+        "original_id": "0000118185",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0053": {
+        "category": "BPH",
+        "original_id": "0000120521",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0054": {
+        "category": "BPH",
+        "original_id": "0000129347",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0055": {
+        "category": "BPH",
+        "original_id": "0000131712",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0056": {
+        "category": "BPH",
+        "original_id": "0000136475",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0057": {
+        "category": "BPH",
+        "original_id": "0000144965",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0058": {
+        "category": "BPH",
+        "original_id": "0000145995",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0059": {
+        "category": "BPH",
+        "original_id": "0000146831",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0060": {
+        "category": "BPH",
+        "original_id": "0000148463",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0061": {
+        "category": "BPH",
+        "original_id": "0000150334",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0062": {
+        "category": "BPH",
+        "original_id": "0000155822",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0063": {
+        "category": "BPH",
+        "original_id": "0000160051",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0064": {
+        "category": "BPH",
+        "original_id": "0000167170",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0065": {
+        "category": "BPH",
+        "original_id": "0000174669",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0066": {
+        "category": "BPH",
+        "original_id": "0000175288",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0067": {
+        "category": "BPH",
+        "original_id": "0000175625",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0068": {
+        "category": "BPH",
+        "original_id": "0000175632",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0069": {
+        "category": "BPH",
+        "original_id": "0000179316",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0070": {
+        "category": "BPH",
+        "original_id": "0000186988",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0071": {
+        "category": "BPH",
+        "original_id": "0000191032",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0072": {
+        "category": "BPH",
+        "original_id": "0000194450",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0073": {
+        "category": "BPH",
+        "original_id": "0000197796",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0074": {
+        "category": "BPH",
+        "original_id": "0000206200",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0075": {
+        "category": "BPH",
+        "original_id": "0000219983",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0076": {
+        "category": "BPH",
+        "original_id": "0000222648",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0077": {
+        "category": "BPH",
+        "original_id": "0000222672",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0078": {
+        "category": "BPH",
+        "original_id": "0000237262",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0079": {
+        "category": "BPH",
+        "original_id": "0000243110",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0080": {
+        "category": "BPH",
+        "original_id": "0000243734",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0081": {
+        "category": "BPH",
+        "original_id": "0000250198",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0082": {
+        "category": "BPH",
+        "original_id": "0000253467",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0083": {
+        "category": "BPH",
+        "original_id": "0000254431",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0084": {
+        "category": "BPH",
+        "original_id": "0000255921",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0085": {
+        "category": "BPH",
+        "original_id": "0000259996",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0086": {
+        "category": "BPH",
+        "original_id": "0000266857",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0087": {
+        "category": "BPH",
+        "original_id": "0000267478",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0088": {
+        "category": "BPH",
+        "original_id": "0000270372",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0089": {
+        "category": "BPH",
+        "original_id": "0000276005",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0090": {
+        "category": "BPH",
+        "original_id": "0000277340",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0091": {
+        "category": "BPH",
+        "original_id": "0000279522",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0092": {
+        "category": "BPH",
+        "original_id": "0000284822",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0093": {
+        "category": "BPH",
+        "original_id": "0000288928",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0094": {
+        "category": "BPH",
+        "original_id": "0000309059",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0095": {
+        "category": "BPH",
+        "original_id": "0000310016",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0096": {
+        "category": "BPH",
+        "original_id": "0000310294",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0097": {
+        "category": "BPH",
+        "original_id": "0000324834",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0098": {
+        "category": "BPH",
+        "original_id": "0000330302",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0099": {
+        "category": "BPH",
+        "original_id": "0000335924",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0100": {
+        "category": "BPH",
+        "original_id": "0000336244",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0101": {
+        "category": "BPH",
+        "original_id": "0000346254",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0102": {
+        "category": "BPH",
+        "original_id": "0000347848",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0103": {
+        "category": "BPH",
+        "original_id": "0000350422",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0104": {
+        "category": "BPH",
+        "original_id": "0000355002",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0105": {
+        "category": "BPH",
+        "original_id": "0000358375",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0106": {
+        "category": "BPH",
+        "original_id": "0000374176",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0107": {
+        "category": "BPH",
+        "original_id": "0000378134",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0108": {
+        "category": "BPH",
+        "original_id": "0000391988",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0109": {
+        "category": "BPH",
+        "original_id": "0000408831",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0110": {
+        "category": "BPH",
+        "original_id": "0000412646",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0111": {
+        "category": "BPH",
+        "original_id": "0000414046",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0112": {
+        "category": "BPH",
+        "original_id": "0000419996",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0113": {
+        "category": "BPH",
+        "original_id": "0000423904",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0114": {
+        "category": "BPH",
+        "original_id": "0000430653",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0115": {
+        "category": "BPH",
+        "original_id": "0000443179",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0116": {
+        "category": "BPH",
+        "original_id": "0000444675",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0117": {
+        "category": "BPH",
+        "original_id": "0000454815",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0118": {
+        "category": "BPH",
+        "original_id": "0000459711",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0119": {
+        "category": "BPH",
+        "original_id": "0000464299",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0120": {
+        "category": "BPH",
+        "original_id": "0000481493",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0121": {
+        "category": "BPH",
+        "original_id": "0000483521",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0122": {
+        "category": "BPH",
+        "original_id": "0000493392",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0123": {
+        "category": "BPH",
+        "original_id": "0000494047",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0124": {
+        "category": "BPH",
+        "original_id": "0000494282",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0125": {
+        "category": "BPH",
+        "original_id": "0000494711",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0126": {
+        "category": "BPH",
+        "original_id": "0000499805",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0127": {
+        "category": "BPH",
+        "original_id": "0000503890",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0128": {
+        "category": "BPH",
+        "original_id": "0000507723",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0129": {
+        "category": "BPH",
+        "original_id": "0000514441",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0130": {
+        "category": "BPH",
+        "original_id": "0000515635",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0131": {
+        "category": "BPH",
+        "original_id": "0000518270",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0132": {
+        "category": "BPH",
+        "original_id": "0000518461",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0133": {
+        "category": "BPH",
+        "original_id": "0000524410",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0134": {
+        "category": "BPH",
+        "original_id": "0000524583",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0135": {
+        "category": "BPH",
+        "original_id": "0000525276",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0136": {
+        "category": "BPH",
+        "original_id": "0000530404",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0137": {
+        "category": "BPH",
+        "original_id": "0000531146",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0138": {
+        "category": "BPH",
+        "original_id": "0000532902",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0139": {
+        "category": "BPH",
+        "original_id": "0000535465",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0140": {
+        "category": "BPH",
+        "original_id": "0000542541",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0141": {
+        "category": "BPH",
+        "original_id": "0000547643",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0142": {
+        "category": "BPH",
+        "original_id": "0000558957",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0143": {
+        "category": "BPH",
+        "original_id": "0000562150",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0144": {
+        "category": "BPH",
+        "original_id": "0000572492",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0145": {
+        "category": "BPH",
+        "original_id": "0000586332",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0146": {
+        "category": "BPH",
+        "original_id": "0000586369",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0147": {
+        "category": "BPH",
+        "original_id": "0000587071",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0148": {
+        "category": "BPH",
+        "original_id": "0000587395",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0149": {
+        "category": "BPH",
+        "original_id": "0000587596",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0150": {
+        "category": "BPH",
+        "original_id": "0000596644",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0151": {
+        "category": "BPH",
+        "original_id": "0000599371",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0152": {
+        "category": "BPH",
+        "original_id": "0000601678",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0153": {
+        "category": "BPH",
+        "original_id": "0000605096",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0154": {
+        "category": "BPH",
+        "original_id": "0000607439",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0155": {
+        "category": "BPH",
+        "original_id": "0000609272",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0156": {
+        "category": "BPH",
+        "original_id": "0000611312",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0157": {
+        "category": "BPH",
+        "original_id": "0000614113",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0158": {
+        "category": "BPH",
+        "original_id": "0000615332",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0159": {
+        "category": "BPH",
+        "original_id": "0000625985",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0160": {
+        "category": "BPH",
+        "original_id": "0000626657",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0161": {
+        "category": "BPH",
+        "original_id": "0000629449",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0162": {
+        "category": "BPH",
+        "original_id": "0000631260",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0163": {
+        "category": "BPH",
+        "original_id": "0000641810",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0164": {
+        "category": "BPH",
+        "original_id": "0000646396",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0165": {
+        "category": "BPH",
+        "original_id": "0000650235",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0166": {
+        "category": "BPH",
+        "original_id": "0000652871",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0167": {
+        "category": "BPH",
+        "original_id": "0000661886",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0168": {
+        "category": "BPH",
+        "original_id": "0000661930",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0169": {
+        "category": "BPH",
+        "original_id": "0000670060",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0170": {
+        "category": "BPH",
+        "original_id": "0000674288",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0171": {
+        "category": "BPH",
+        "original_id": "0000694632",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0172": {
+        "category": "BPH",
+        "original_id": "0000708021",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0173": {
+        "category": "BPH",
+        "original_id": "0000709182",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0174": {
+        "category": "BPH",
+        "original_id": "0000733896",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0175": {
+        "category": "BPH",
+        "original_id": "0000745786",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0176": {
+        "category": "BPH",
+        "original_id": "0000748787",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0177": {
+        "category": "BPH",
+        "original_id": "0000759575",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0178": {
+        "category": "BPH",
+        "original_id": "0000764780",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0179": {
+        "category": "BPH",
+        "original_id": "0000769810",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0180": {
+        "category": "BPH",
+        "original_id": "0000775812",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0181": {
+        "category": "BPH",
+        "original_id": "0000788645",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0182": {
+        "category": "BPH",
+        "original_id": "0000792590",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0183": {
+        "category": "BPH",
+        "original_id": "0000797798",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0184": {
+        "category": "BPH",
+        "original_id": "0000812983",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0185": {
+        "category": "BPH",
+        "original_id": "0000819512",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0186": {
+        "category": "BPH",
+        "original_id": "0000831893",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0187": {
+        "category": "BPH",
+        "original_id": "0000836817",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0188": {
+        "category": "BPH",
+        "original_id": "0000838323",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0189": {
+        "category": "BPH",
+        "original_id": "0000839896",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0190": {
+        "category": "BPH",
+        "original_id": "0000841616",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0191": {
+        "category": "BPH",
+        "original_id": "0000842206",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0192": {
+        "category": "BPH",
+        "original_id": "0000851425",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0193": {
+        "category": "BPH",
+        "original_id": "0000856425",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0194": {
+        "category": "BPH",
+        "original_id": "0000857651",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0195": {
+        "category": "BPH",
+        "original_id": "0000861155",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0196": {
+        "category": "BPH",
+        "original_id": "0000863581",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0197": {
+        "category": "BPH",
+        "original_id": "0000867115",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0198": {
+        "category": "BPH",
+        "original_id": "0000868707",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0199": {
+        "category": "BPH",
+        "original_id": "0000874637",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0200": {
+        "category": "BPH",
+        "original_id": "0000880180",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0201": {
+        "category": "BPH",
+        "original_id": "0000881107",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0202": {
+        "category": "BPH",
+        "original_id": "0000885544",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0203": {
+        "category": "BPH",
+        "original_id": "0000902786",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0204": {
+        "category": "BPH",
+        "original_id": "0000909756",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0205": {
+        "category": "BPH",
+        "original_id": "0000917594",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0206": {
+        "category": "BPH",
+        "original_id": "0000919881",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0207": {
+        "category": "BPH",
+        "original_id": "0000949728",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0208": {
+        "category": "BPH",
+        "original_id": "0000949892",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0209": {
+        "category": "BPH",
+        "original_id": "0000953606",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0210": {
+        "category": "BPH",
+        "original_id": "0000957414",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0211": {
+        "category": "BPH",
+        "original_id": "0000957612",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0212": {
+        "category": "BPH",
+        "original_id": "0000957649",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0213": {
+        "category": "BPH",
+        "original_id": "0000959518",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0214": {
+        "category": "BPH",
+        "original_id": "0000960689",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0215": {
+        "category": "BPH",
+        "original_id": "0000960809",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0216": {
+        "category": "BPH",
+        "original_id": "0000965860",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0217": {
+        "category": "BPH",
+        "original_id": "0000968679",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0218": {
+        "category": "BPH",
+        "original_id": "0000971401",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0219": {
+        "category": "BPH",
+        "original_id": "0000972532",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0220": {
+        "category": "BPH",
+        "original_id": "0000974277",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0221": {
+        "category": "BPH",
+        "original_id": "0000974295",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0222": {
+        "category": "BPH",
+        "original_id": "0000974922",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0223": {
+        "category": "BPH",
+        "original_id": "0000985208",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0224": {
+        "category": "BPH",
+        "original_id": "0000986112",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0225": {
+        "category": "BPH",
+        "original_id": "0000987054",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0226": {
+        "category": "BPH",
+        "original_id": "0000992352",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0227": {
+        "category": "BPH",
+        "original_id": "0000997085",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0228": {
+        "category": "BPH",
+        "original_id": "0001003143",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0229": {
+        "category": "BPH",
+        "original_id": "0001004516",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0230": {
+        "category": "BPH",
+        "original_id": "0001005614",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0231": {
+        "category": "BPH",
+        "original_id": "0001008561",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0232": {
+        "category": "BPH",
+        "original_id": "0001010008",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0233": {
+        "category": "BPH",
+        "original_id": "0001023852",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0234": {
+        "category": "BPH",
+        "original_id": "0001029966",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0235": {
+        "category": "BPH",
+        "original_id": "0001033210",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0236": {
+        "category": "BPH",
+        "original_id": "0001041935",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0237": {
+        "category": "BPH",
+        "original_id": "0001059910",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0238": {
+        "category": "BPH",
+        "original_id": "0001066533",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0239": {
+        "category": "BPH",
+        "original_id": "0001075087",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0240": {
+        "category": "BPH",
+        "original_id": "0001077461",
+        "split": "train",
+        "description": "良性前列腺增生"
+    },
+    "Prostate_0241": {
+        "category": "PCA",
+        "original_id": "0000002645",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0242": {
+        "category": "PCA",
+        "original_id": "0000004975",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0243": {
+        "category": "PCA",
+        "original_id": "0000007093",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0244": {
+        "category": "PCA",
+        "original_id": "0000010702",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0245": {
+        "category": "PCA",
+        "original_id": "0000010868",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0246": {
+        "category": "PCA",
+        "original_id": "0000012175",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0247": {
+        "category": "PCA",
+        "original_id": "0000016191",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0248": {
+        "category": "PCA",
+        "original_id": "0000018657",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0249": {
+        "category": "PCA",
+        "original_id": "0000019651",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0250": {
+        "category": "PCA",
+        "original_id": "0000022326",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0251": {
+        "category": "PCA",
+        "original_id": "0000024796",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0252": {
+        "category": "PCA",
+        "original_id": "0000024890",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0253": {
+        "category": "PCA",
+        "original_id": "0000025778",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0254": {
+        "category": "PCA",
+        "original_id": "0000028164",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0255": {
+        "category": "PCA",
+        "original_id": "0000028383",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0256": {
+        "category": "PCA",
+        "original_id": "0000029373",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0257": {
+        "category": "PCA",
+        "original_id": "0000039506",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0258": {
+        "category": "PCA",
+        "original_id": "0000048185",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0259": {
+        "category": "PCA",
+        "original_id": "0000049708",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0260": {
+        "category": "PCA",
+        "original_id": "0000050252",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0261": {
+        "category": "PCA",
+        "original_id": "0000051529",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0262": {
+        "category": "PCA",
+        "original_id": "0000054981",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0263": {
+        "category": "PCA",
+        "original_id": "0000057164",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0264": {
+        "category": "PCA",
+        "original_id": "0000059208",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0265": {
+        "category": "PCA",
+        "original_id": "0000061439",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0266": {
+        "category": "PCA",
+        "original_id": "0000069211",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0267": {
+        "category": "PCA",
+        "original_id": "0000076837",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0268": {
+        "category": "PCA",
+        "original_id": "0000077557",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0269": {
+        "category": "PCA",
+        "original_id": "0000092025",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0270": {
+        "category": "PCA",
+        "original_id": "0000093234",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0271": {
+        "category": "PCA",
+        "original_id": "0000093664",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0272": {
+        "category": "PCA",
+        "original_id": "0000098957",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0273": {
+        "category": "PCA",
+        "original_id": "0000101286",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0274": {
+        "category": "PCA",
+        "original_id": "0000102138",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0275": {
+        "category": "PCA",
+        "original_id": "0000103611",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0276": {
+        "category": "PCA",
+        "original_id": "0000104027",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0277": {
+        "category": "PCA",
+        "original_id": "0000106789",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0278": {
+        "category": "PCA",
+        "original_id": "0000108766",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0279": {
+        "category": "PCA",
+        "original_id": "0000109364",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0280": {
+        "category": "PCA",
+        "original_id": "0000109785",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0281": {
+        "category": "PCA",
+        "original_id": "0000113837",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0282": {
+        "category": "PCA",
+        "original_id": "0000120116",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0283": {
+        "category": "PCA",
+        "original_id": "0000129346",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0284": {
+        "category": "PCA",
+        "original_id": "0000129573",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0285": {
+        "category": "PCA",
+        "original_id": "0000130964",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0286": {
+        "category": "PCA",
+        "original_id": "0000141978",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0287": {
+        "category": "PCA",
+        "original_id": "0000145319",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0288": {
+        "category": "PCA",
+        "original_id": "0000146403",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0289": {
+        "category": "PCA",
+        "original_id": "0000147428",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0290": {
+        "category": "PCA",
+        "original_id": "0000154016",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0291": {
+        "category": "PCA",
+        "original_id": "0000158350",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0292": {
+        "category": "PCA",
+        "original_id": "0000158475",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0293": {
+        "category": "PCA",
+        "original_id": "0000166190",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0294": {
+        "category": "PCA",
+        "original_id": "0000172601",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0295": {
+        "category": "PCA",
+        "original_id": "0000175754",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0296": {
+        "category": "PCA",
+        "original_id": "0000176080",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0297": {
+        "category": "PCA",
+        "original_id": "0000177171",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0298": {
+        "category": "PCA",
+        "original_id": "0000179108",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0299": {
+        "category": "PCA",
+        "original_id": "0000192450",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0300": {
+        "category": "PCA",
+        "original_id": "0000192461",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0301": {
+        "category": "PCA",
+        "original_id": "0000193495",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0302": {
+        "category": "PCA",
+        "original_id": "0000193687",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0303": {
+        "category": "PCA",
+        "original_id": "0000201038",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0304": {
+        "category": "PCA",
+        "original_id": "0000214959",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0305": {
+        "category": "PCA",
+        "original_id": "0000232439",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0306": {
+        "category": "PCA",
+        "original_id": "0000238787",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0307": {
+        "category": "PCA",
+        "original_id": "0000244361",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0308": {
+        "category": "PCA",
+        "original_id": "0000245842",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0309": {
+        "category": "PCA",
+        "original_id": "0000254590",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0310": {
+        "category": "PCA",
+        "original_id": "0000257064",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0311": {
+        "category": "PCA",
+        "original_id": "0000302144",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0312": {
+        "category": "PCA",
+        "original_id": "0000306024",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0313": {
+        "category": "PCA",
+        "original_id": "0000313298",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0314": {
+        "category": "PCA",
+        "original_id": "0000315035",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0315": {
+        "category": "PCA",
+        "original_id": "0000320095",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0316": {
+        "category": "PCA",
+        "original_id": "0000320504",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0317": {
+        "category": "PCA",
+        "original_id": "0000326945",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0318": {
+        "category": "PCA",
+        "original_id": "0000334619",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0319": {
+        "category": "PCA",
+        "original_id": "0000334973",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0320": {
+        "category": "PCA",
+        "original_id": "0000347429",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0321": {
+        "category": "PCA",
+        "original_id": "0000350117",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0322": {
+        "category": "PCA",
+        "original_id": "0000354736",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0323": {
+        "category": "PCA",
+        "original_id": "0000363283",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0324": {
+        "category": "PCA",
+        "original_id": "0000373396",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0325": {
+        "category": "PCA",
+        "original_id": "0000376050",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0326": {
+        "category": "PCA",
+        "original_id": "0000377139",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0327": {
+        "category": "PCA",
+        "original_id": "0000378647",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0328": {
+        "category": "PCA",
+        "original_id": "0000379327",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0329": {
+        "category": "PCA",
+        "original_id": "0000379508",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0330": {
+        "category": "PCA",
+        "original_id": "0000392928",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0331": {
+        "category": "PCA",
+        "original_id": "0000395297",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0332": {
+        "category": "PCA",
+        "original_id": "0000400233",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0333": {
+        "category": "PCA",
+        "original_id": "0000401818",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0334": {
+        "category": "PCA",
+        "original_id": "0000424972",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0335": {
+        "category": "PCA",
+        "original_id": "0000427061",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0336": {
+        "category": "PCA",
+        "original_id": "0000432592",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0337": {
+        "category": "PCA",
+        "original_id": "0000439756",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0338": {
+        "category": "PCA",
+        "original_id": "0000449204",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0339": {
+        "category": "PCA",
+        "original_id": "0000451245",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0340": {
+        "category": "PCA",
+        "original_id": "0000459791",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0341": {
+        "category": "PCA",
+        "original_id": "0000463176",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0342": {
+        "category": "PCA",
+        "original_id": "0000465755",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0343": {
+        "category": "PCA",
+        "original_id": "0000466275",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0344": {
+        "category": "PCA",
+        "original_id": "0000466814",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0345": {
+        "category": "PCA",
+        "original_id": "0000468154",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0346": {
+        "category": "PCA",
+        "original_id": "0000471897",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0347": {
+        "category": "PCA",
+        "original_id": "0000480164",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0348": {
+        "category": "PCA",
+        "original_id": "0000480637",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0349": {
+        "category": "PCA",
+        "original_id": "0000497284",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0350": {
+        "category": "PCA",
+        "original_id": "0000502098",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0351": {
+        "category": "PCA",
+        "original_id": "0000502281",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0352": {
+        "category": "PCA",
+        "original_id": "0000505209",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0353": {
+        "category": "PCA",
+        "original_id": "0000511678",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0354": {
+        "category": "PCA",
+        "original_id": "0000518012",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0355": {
+        "category": "PCA",
+        "original_id": "0000520391",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0356": {
+        "category": "PCA",
+        "original_id": "0000520710",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0357": {
+        "category": "PCA",
+        "original_id": "0000530064",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0358": {
+        "category": "PCA",
+        "original_id": "0000530810",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0359": {
+        "category": "PCA",
+        "original_id": "0000534154",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0360": {
+        "category": "PCA",
+        "original_id": "0000535051",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0361": {
+        "category": "PCA",
+        "original_id": "0000537887",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0362": {
+        "category": "PCA",
+        "original_id": "0000540235",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0363": {
+        "category": "PCA",
+        "original_id": "0000541782",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0364": {
+        "category": "PCA",
+        "original_id": "0000562898",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0365": {
+        "category": "PCA",
+        "original_id": "0000565515",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0366": {
+        "category": "PCA",
+        "original_id": "0000576321",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0367": {
+        "category": "PCA",
+        "original_id": "0000578672",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0368": {
+        "category": "PCA",
+        "original_id": "0000583414",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0369": {
+        "category": "PCA",
+        "original_id": "0000587859",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0370": {
+        "category": "PCA",
+        "original_id": "0000591904",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0371": {
+        "category": "PCA",
+        "original_id": "0000594029",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0372": {
+        "category": "PCA",
+        "original_id": "0000596224",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0373": {
+        "category": "PCA",
+        "original_id": "0000596511",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0374": {
+        "category": "PCA",
+        "original_id": "0000598242",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0375": {
+        "category": "PCA",
+        "original_id": "0000601948",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0376": {
+        "category": "PCA",
+        "original_id": "0000607439",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0377": {
+        "category": "PCA",
+        "original_id": "0000614264",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0378": {
+        "category": "PCA",
+        "original_id": "0000620049",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0379": {
+        "category": "PCA",
+        "original_id": "0000620450",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0380": {
+        "category": "PCA",
+        "original_id": "0000621981",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0381": {
+        "category": "PCA",
+        "original_id": "0000628900",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0382": {
+        "category": "PCA",
+        "original_id": "0000637472",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0383": {
+        "category": "PCA",
+        "original_id": "0000637707",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0384": {
+        "category": "PCA",
+        "original_id": "0000641280",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0385": {
+        "category": "PCA",
+        "original_id": "0000643224",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0386": {
+        "category": "PCA",
+        "original_id": "0000647456",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0387": {
+        "category": "PCA",
+        "original_id": "0000647594",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0388": {
+        "category": "PCA",
+        "original_id": "0000664574",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0389": {
+        "category": "PCA",
+        "original_id": "0000669849",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0390": {
+        "category": "PCA",
+        "original_id": "0000670194",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0391": {
+        "category": "PCA",
+        "original_id": "0000672824",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0392": {
+        "category": "PCA",
+        "original_id": "0000682647",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0393": {
+        "category": "PCA",
+        "original_id": "0000685552",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0394": {
+        "category": "PCA",
+        "original_id": "0000703205",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0395": {
+        "category": "PCA",
+        "original_id": "0000706631",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0396": {
+        "category": "PCA",
+        "original_id": "0000708322",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0397": {
+        "category": "PCA",
+        "original_id": "0000708353",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0398": {
+        "category": "PCA",
+        "original_id": "0000730232",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0399": {
+        "category": "PCA",
+        "original_id": "0000732775",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0400": {
+        "category": "PCA",
+        "original_id": "0000734456",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0401": {
+        "category": "PCA",
+        "original_id": "0000736411",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0402": {
+        "category": "PCA",
+        "original_id": "0000744959",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0403": {
+        "category": "PCA",
+        "original_id": "0000751856",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0404": {
+        "category": "PCA",
+        "original_id": "0000754612",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0405": {
+        "category": "PCA",
+        "original_id": "0000760228",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0406": {
+        "category": "PCA",
+        "original_id": "0000763374",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0407": {
+        "category": "PCA",
+        "original_id": "0000768488",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0408": {
+        "category": "PCA",
+        "original_id": "0000771459",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0409": {
+        "category": "PCA",
+        "original_id": "0000801986",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0410": {
+        "category": "PCA",
+        "original_id": "0000811737",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0411": {
+        "category": "PCA",
+        "original_id": "0000826147",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0412": {
+        "category": "PCA",
+        "original_id": "0000827851",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0413": {
+        "category": "PCA",
+        "original_id": "0000833047",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0414": {
+        "category": "PCA",
+        "original_id": "0000838738",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0415": {
+        "category": "PCA",
+        "original_id": "0000849061",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0416": {
+        "category": "PCA",
+        "original_id": "0000851187",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0417": {
+        "category": "PCA",
+        "original_id": "0000852378",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0418": {
+        "category": "PCA",
+        "original_id": "0000858995",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0419": {
+        "category": "PCA",
+        "original_id": "0000860539",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0420": {
+        "category": "PCA",
+        "original_id": "0000867431",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0421": {
+        "category": "PCA",
+        "original_id": "0000887724",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0422": {
+        "category": "PCA",
+        "original_id": "0000903045",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0423": {
+        "category": "PCA",
+        "original_id": "0000910550",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0424": {
+        "category": "PCA",
+        "original_id": "0000915681",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0425": {
+        "category": "PCA",
+        "original_id": "0000918371",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0426": {
+        "category": "PCA",
+        "original_id": "0000919695",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0427": {
+        "category": "PCA",
+        "original_id": "0000922466",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0428": {
+        "category": "PCA",
+        "original_id": "0000931242",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0429": {
+        "category": "PCA",
+        "original_id": "0000931247",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0430": {
+        "category": "PCA",
+        "original_id": "0000950050",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0431": {
+        "category": "PCA",
+        "original_id": "0000958604",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0432": {
+        "category": "PCA",
+        "original_id": "0000958648",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0433": {
+        "category": "PCA",
+        "original_id": "0000959138",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0434": {
+        "category": "PCA",
+        "original_id": "0000960087",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0435": {
+        "category": "PCA",
+        "original_id": "0000961829",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0436": {
+        "category": "PCA",
+        "original_id": "0000964362",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0437": {
+        "category": "PCA",
+        "original_id": "0000965854",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0438": {
+        "category": "PCA",
+        "original_id": "0000970885",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0439": {
+        "category": "PCA",
+        "original_id": "0000972681",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0440": {
+        "category": "PCA",
+        "original_id": "0000978016",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0441": {
+        "category": "PCA",
+        "original_id": "0000978657",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0442": {
+        "category": "PCA",
+        "original_id": "0000979663",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0443": {
+        "category": "PCA",
+        "original_id": "0000980621",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0444": {
+        "category": "PCA",
+        "original_id": "0000981461",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0445": {
+        "category": "PCA",
+        "original_id": "0000993957",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0446": {
+        "category": "PCA",
+        "original_id": "0000997565",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0447": {
+        "category": "PCA",
+        "original_id": "0000999156",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0448": {
+        "category": "PCA",
+        "original_id": "0001002003",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0449": {
+        "category": "PCA",
+        "original_id": "0001002107",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0450": {
+        "category": "PCA",
+        "original_id": "0001008187",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0451": {
+        "category": "PCA",
+        "original_id": "0001008677",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0452": {
+        "category": "PCA",
+        "original_id": "0001011786",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0453": {
+        "category": "PCA",
+        "original_id": "0001012940",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0454": {
+        "category": "PCA",
+        "original_id": "0001018026",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0455": {
+        "category": "PCA",
+        "original_id": "0001029952",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0456": {
+        "category": "PCA",
+        "original_id": "0001045985",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0457": {
+        "category": "PCA",
+        "original_id": "0001072424",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0458": {
+        "category": "PCA",
+        "original_id": "0001083956",
+        "split": "train",
+        "description": "前列腺癌"
+    },
+    "Prostate_0459": {
+        "category": "PCA",
+        "original_id": "0001084421",
+        "split": "train",
+        "description": "前列腺癌"
+    }
+}
